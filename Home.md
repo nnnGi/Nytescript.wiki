@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/nnnGi/Nytescript/refs/heads/master/Nytescript.png)
+<img src="https://raw.githubusercontent.com/nnnGi/Nytescript/refs/heads/master/Nytescript.png" alt="Alt Text" style="width:10%; height:auto;">
