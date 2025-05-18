@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/nnnGi/Nytescript/refs/heads/master/Nytescript.png" alt="Alt Text" style="width:10vh; height:10vh;">
+# Welcome to the Nytescript Wiki
